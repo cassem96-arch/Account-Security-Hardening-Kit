@@ -4,6 +4,16 @@ A consultant-grade, reusable kit for finding and fixing the account-security gap
 
 **Contains zero passwords, tokens, recovery codes, names, emails, phone numbers, institution names or account numbers.** Enforced by an automated scan (see below).
 
+## At a glance
+
+| | |
+|---|---|
+| **Goal** | Find and fix the account-security gaps that cause most small-business takeovers: reused passwords, no MFA, weak recovery paths and forgotten app access. |
+| **Method** | Built a 4-tier MFA strength hierarchy, a 0–100 Account Hardening Score rubric, a client checklist (Markdown, CSV, 2-page PDF), a platform-by-platform playbook, a completed redacted baseline audit, and an automated secret/PII scanner. |
+| **Findings** | • One real read-only GitHub API check (2026-12-12): 2FA status unknown from that check (token scope), 0 SSH keys and 0 GPG keys on the public profile<br>• No account was changed by this project; owner-only steps are marked Pending Owner Verification<br>• Repo contains zero passwords, tokens or personal data, enforced by `scripts/audit_no_secrets.py` |
+| **Screenshot** | ![Checklist template page 1](screenshots/template_page-1.png) |
+| **How to run** | Follow [Quick start](#quick-start-for-a-small-business); verify the repo with `python3 scripts/audit_no_secrets.py`. |
+
 ## Template preview
 
 | Page 1 — scoring, MFA hierarchy, how to use | Page 2 — before/after checklist & sign-off |
